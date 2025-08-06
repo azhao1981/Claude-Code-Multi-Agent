@@ -22,7 +22,13 @@
       "Bash(date:*)",
       "WebFetch(domain:docs.anthropic.com)",
       "mcp__mcp-feedback-enhanced__interactive_feedback",
-      "mcp__sequential-thinking__sequentialthinking"
+      "mcp__sequential-thinking__sequentialthinking",
+      "Bash(claude mcp add:*)",
+      "Bash(claude mcp list:*)",
+      "WebFetch(domain:www.npmjs.com)",
+      "Bash(npx @modelcontextprotocol/server-memory:*)",
+      "Bash(claude:*)",
+      "WebFetch(domain:www.google.com)"
     ],
     "deny": []
   },

@@ -1,0 +1,34 @@
+{
+  "mcpServers": {
+    "sequential-thinking": {
+      "command": "npx",
+      "args": ["@modelcontextprotocol/server-sequential-thinking"],
+      "env": {}
+    },
+    "mcp-feedback-enhanced": {
+      "command": "npx",
+      "args": ["@modelcontextprotocol/server-feedback-enhanced"],
+      "env": {}
+    },
+    "browsermcp": {
+      "command": "npx",
+      "args": ["@modelcontextprotocol/server-browser"],
+      "env": {}
+    },
+    "shrimp-task-manager": {
+      "command": "npx",
+      "args": ["@modelcontextprotocol/server-shrimp-task-manager"],
+      "env": {}
+    },
+    "playwright-mcp": {
+      "command": "npx",
+      "args": ["@playwright/mcp@latest"],
+      "env": {}
+    },
+    "memory": {
+      "command": "npx",
+      "args": ["@modelcontextprotocol/server-memory"],
+      "env": {}
+    }
+  }
+}
